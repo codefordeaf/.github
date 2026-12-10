@@ -38,3 +38,7 @@ Everyone is welcome, regardless of hearing status or technical experience.
 You don't need to join our organization or transfer your repository to participate. Every project retains its independence.
 
 Organizationへの所属やリポジトリの移管は必要ありません。それぞれのプロジェクトの独立性を尊重します。
+
+- [Website](https://codefordeaf.pages.dev/)
+- [Discussions](https://github.com/orgs/codefordeaf/discussions)
+- [Contribute to the website](https://github.com/codefordeaf/website)
