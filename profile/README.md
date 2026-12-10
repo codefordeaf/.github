@@ -39,6 +39,6 @@ You don't need to join our organization or transfer your repository to participa
 
 Organizationへの所属やリポジトリの移管は必要ありません。それぞれのプロジェクトの独立性を尊重します。
 
-- [Website / 公式サイト](https://codefordeaf.pages.dev/)
+- [Website / 公式サイト](https://codefordeaf.github.io/)
 - [Discussions / アイデア共有・交流](https://github.com/orgs/codefordeaf/discussions)
 - [Contribute to the website / サイトの改善に参加](https://github.com/codefordeaf/website)
